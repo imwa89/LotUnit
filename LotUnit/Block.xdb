@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WidgetPanel>
+<Name>Block</Name><TransparentInput>true</TransparentInput><BackLayer href="Fill.xdb"/><Placement><X><Align>WIDGET_ALIGN_LOW</Align><Size>30</Size></X><Y><Align>WIDGET_ALIGN_LOW</Align><Size>30</Size></Y></Placement>
+</WidgetPanel>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="320" viewBox="0 0 1080 320">
+<defs>
+<linearGradient id="bg" x2="1" y2=".35"><stop stop-color="#102b2c"/><stop offset="1" stop-color="#081617"/></linearGradient>
+<linearGradient id="coin" x2=".6" y2="1"><stop stop-color="#fff3ac"/><stop offset=".55" stop-color="#eeb953"/><stop offset="1" stop-color="#9d581c"/></linearGradient>
+<g id="c"><circle r="13" fill="url(#coin)" stroke="#ffdb80"/><circle r="9" fill="none" stroke="#975620"/><path d="M0 -7L4 0 0 7 -4 0Z" fill="#fff3b7"/></g>
+</defs>
+<rect width="1080" height="320" fill="url(#bg)" rx="16"/>
+<g fill="none" stroke="#5fa59b" opacity=".14"><circle cx="430" cy="325" r="120"/><circle cx="430" cy="325" r="145"/><circle cx="430" cy="325" r="170"/><circle cx="430" cy="325" r="195"/><circle cx="430" cy="325" r="220"/><circle cx="430" cy="325" r="245"/><circle cx="430" cy="325" r="270"/></g>
+<path d="M36 34H1044M36 286H1044" stroke="#a98143"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#ffe4a3">
+<text x="58" y="87" font-size="17" letter-spacing="4">АЛЛОДЫ ОНЛАЙН</text>
+<text x="53" y="187" font-family="Georgia,serif" font-size="102" font-weight="bold">LotUnit</text>
+<text x="58" y="242" font-size="27" fill="#bce3d6">Цена за штуку на аукционе</text>
+<rect x="537" y="65" width="484" height="190" rx="12" fill="#0c1f1f" stroke="#63705b"/>
+<path d="M538 121H1020" stroke="#63705b"/><rect x="538" y="185" width="482" height="60" fill="#183933"/>
+<g text-anchor="middle" font-size="18"><text x="604" y="101">В лоте</text><text x="748" y="101">Выкуп</text><text x="925" y="101">За штуку</text></g>
+<g font-size="26" fill="#edf6ee" text-anchor="middle"><text x="604" y="162">10</text><text x="604" y="224">25</text><text x="730" y="162">10 000</text><text x="730" y="224">20 000</text><text x="911" y="162">1 000</text><text x="911" y="224" fill="#93f3ca" font-weight="bold">800</text></g>
+<use href="#c" x="802" y="153"/><use href="#c" x="973" y="153"/><use href="#c" x="802" y="215"/><use href="#c" x="973" y="215"/>
+</g></svg>

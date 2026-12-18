@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WidgetForm>
+<Name>LotUnit</Name><Priority>5600</Priority>
+<Children><Item href="Templates.xdb#xpointer(/WidgetPanel)"/></Children>
+<Placement><QuantumScale>false</QuantumScale><X><Align>WIDGET_ALIGN_BOTH</Align></X><Y><Align>WIDGET_ALIGN_BOTH</Align></Y></Placement>
+<Visible>true</Visible><Enabled>true</Enabled><TransparentInput>false</TransparentInput><PickChildrenOnly>true</PickChildrenOnly>
+</WidgetForm>

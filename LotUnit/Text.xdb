@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WidgetTextView>
+<Name>Text</Name><TransparentInput>true</TransparentInput><FormatFileRef href="text.txt"/><TextStyle><ellipsis>true</ellipsis></TextStyle><Placement><X><Align>WIDGET_ALIGN_LOW</Align><Size>30</Size></X><Y><Align>WIDGET_ALIGN_LOW</Align><Size>30</Size></Y></Placement>
+</WidgetTextView>

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WidgetPanel>
+<Name>Templates</Name><Visible>false</Visible><Placement><X><Align>WIDGET_ALIGN_LOW</Align><Size>30</Size></X><Y><Align>WIDGET_ALIGN_LOW</Align><Size>30</Size></Y></Placement><Children><Item href="Block.xdb#xpointer(/WidgetPanel)"/><Item href="Text.xdb#xpointer(/WidgetTextView)"/><Item href="Press.xdb#xpointer(/WidgetButton)"/><Item href="Gold.xdb#xpointer(/WidgetPanel)"/><Item href="Silver.xdb#xpointer(/WidgetPanel)"/><Item href="Copper.xdb#xpointer(/WidgetPanel)"/></Children>
+</WidgetPanel>

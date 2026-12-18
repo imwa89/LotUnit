@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<UIAddon>
+<Name>LotUnit</Name><AutoStart>true</AutoStart>
+<Form href="Main.(WidgetForm).xdb#xpointer(/WidgetForm)"/>
+<ScriptFileRefs><Item href="/Mods/SampleCommon/SampleAddonBase.lua"/><Item href="LotUnit.lua"/></ScriptFileRefs>
+<userAddonInfo><name href="name.txt"/><description href="desc.txt"/><author>LotUnit</author><version>150</version><apiVersion>-1</apiVersion><useCommonScripts>false</useCommonScripts></userAddonInfo>
+<localizedNameFileRef href="name.txt"/><localizedDescFileRef href="desc.txt"/>
+</UIAddon>
